@@ -20,8 +20,8 @@ This is a React application that allows users to customize a t-shirt preview by 
 1. Clone the repository
 
 ```
-git clone https://github.com/yourusername/monogram-tshirt-app.git
-cd monogram-tshirt-app
+git clone https://github.com/cloudinary-devs/personalize-products
+cd personalized-products
 ```
 
 2. Install dependencies
